@@ -212,7 +212,7 @@ def zeeH(data,phi_mass,sample):
     zee = dataframe['Events'].Filter("isGoodLumi", "passed_lumiFilter")
     zee = zee.Filter('HLT_passed','passed_HLT')
     if data['isMC']:
-        zee = zee.Define("Pileup_weight", "getPUweight(Pileup_nPU, puWeight_{},sample_isMC)".format(data['era']))
+        zee = zee.Define("Pileup_weight", "getPUweight(Pileup_nTrueInt, puWeight_{},sample_isMC)".format(data['era']))
         if data['customNanoAOD']:
             zee = genAna(zee)
     #Apply Lepton ID (no ISO)
@@ -281,7 +281,7 @@ def wenuH(data,phi_mass,sample):
     wen = dataframe['Events'].Filter("isGoodLumi", "passed_lumiFilter")
     wen = wen.Filter('HLT_passed', 'passed_HLT')
     if data['isMC']:
-        wen = wen.Define("Pileup_weight", "getPUweight(Pileup_nPU, puWeight_{}, sample_isMC)".format(data['era']))
+        wen = wen.Define("Pileup_weight", "getPUweight(Pileup_nTrueInt, puWeight_{}, sample_isMC)".format(data['era']))
         if data['customNanoAOD']:
             wen = genAna(wen)
 
@@ -336,7 +336,7 @@ def wmunuH(data,phi_mass,sample):
     wmn = wmn.Filter('HLT_passed', 'passed_HLT')
     
     if data['isMC']:
-        wmn = wmn.Define("Pileup_weight", "getPUweight(Pileup_nPU, puWeight_{}, sample_isMC)".format(data['era']))
+        wmn = wmn.Define("Pileup_weight", "getPUweight(Pileup_nTrueInt, puWeight_{}, sample_isMC)".format(data['era']))
         if data['customNanoAOD']:
             wmn = genAna(wmn)
     
@@ -389,7 +389,7 @@ def wmugamma(data,sample):
     wmg = wmg.Filter('HLT_passed', 'passed_HLT')
     
     if data['isMC']:
-        wmg = wmg.Define("Pileup_weight", "getPUweight(Pileup_nPU, puWeight_{}, sample_isMC)".format(data['era']))
+        wmg = wmg.Define("Pileup_weight", "getPUweight(Pileup_nTrueInt, puWeight_{}, sample_isMC)".format(data['era']))
         if data['customNanoAOD']:
             wmg = genAna(wmg)
     
@@ -427,7 +427,7 @@ def wegamma(data,sample):
     wen = dataframe['Events'].Filter("isGoodLumi", "passed_lumiFilter")
     wen = wen.Filter('HLT_passed', 'passed_HLT')
     if data['isMC']:
-        wen = wen.Define("Pileup_weight", "getPUweight(Pileup_nPU, puWeight_{}, sample_isMC)".format(data['era']))
+        wen = wen.Define("Pileup_weight", "getPUweight(Pileup_nTrueInt, puWeight_{}, sample_isMC)".format(data['era']))
         if data['customNanoAOD']:
             wen = genAna(wen)
 
@@ -465,7 +465,7 @@ def zmumuH(data,phi_mass,sample):
     zmm = dataframe['Events'].Filter("isGoodLumi", "passed_lumiFilter")
     zmm = zmm.Filter('HLT_passed','passed_HLT')
     if data['isMC']:
-        zmm = zmm.Define("Pileup_weight", "getPUweight(Pileup_nPU, puWeight_{},sample_isMC)".format(data['era']))
+        zmm = zmm.Define("Pileup_weight", "getPUweight(Pileup_nTrueInt, puWeight_{},sample_isMC)".format(data['era']))
         if data['customNanoAOD']:
             zmm = genAna(zmm)
     #Apply Lepton ID (no ISO)

@@ -23,7 +23,7 @@ for m in [15, 20, 30, 40, 50, 55]:
             if br =='2G2Q':
                 suffix='_v2'
             else:
-                suffix=''
+                suffix='_v2'
                 
             samples_signal_2018["ttH{}_M{}_ctau{}_2018".format(br, m, ct)] = {
                 'dataset': "local:root://cmsxrootd.fnal.gov//store/user/gfavila/DDP/UL2018/ttH_ttSemiLep_HTo2LongLivedTo{}_MH-125_MFF-{}_ctau-{}mm{}.root".format(br, m, ct,suffix),
